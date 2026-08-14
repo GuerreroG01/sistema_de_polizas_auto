@@ -1,0 +1,6 @@
+@sistema_de_polizas_auto_HostAddress = http://localhost:5240
+
+GET {{sistema_de_polizas_auto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
