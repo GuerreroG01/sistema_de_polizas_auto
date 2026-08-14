@@ -49,6 +49,9 @@ dotnet restore
 ### 4. Aplicar las migraciones a la base de datos
 
 ```bash
+dotnet ef migrations add InitialMigration
+```
+```bash
 dotnet ef database update
 ```
 

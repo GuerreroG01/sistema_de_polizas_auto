@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "155e2c95-8902-4edd-b620-2316deba780b",
+    "_postman_id": "5b7a8ddc-b7db-40c5-8959-495465ee261e",
     "name": "Sistema de Pólizas Auto",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "55632503"
@@ -140,7 +140,7 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "http://localhost:5240/api/Polizas/4",
+              "raw": "http://localhost:5240/api/Polizas/1",
               "protocol": "http",
               "host": [
                 "localhost"
@@ -149,7 +149,7 @@
               "path": [
                 "api",
                 "Polizas",
-                "4"
+                "1"
               ]
             }
           },
