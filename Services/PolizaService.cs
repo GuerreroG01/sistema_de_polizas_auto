@@ -75,7 +75,7 @@ public class PolizaService : IPolizaService
         {
             ClienteId = cliente.Id,
             VehiculoId = vehiculo.Id,
-            FechaEmision = DateTime.UtcNow,
+            FechaEmision = DateTime.UtcNow.AddHours(-6),
             SumaAsegurada = sumaAsegurada,
             PrimaTotal = primaTotal,
             PolizasCoberturas = coberturas
