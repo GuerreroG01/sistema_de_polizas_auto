@@ -58,6 +58,14 @@ dotnet ef database update
 dotnet run
 ```
 
+## Colección de Postman
+
+La colección se encuentra en el directorio raíz del proyecto:
+
+```text
+postman_collection
+```
+
 ## Arquitectura
 
 - **Controllers:** Exposición de los endpoints HTTP.

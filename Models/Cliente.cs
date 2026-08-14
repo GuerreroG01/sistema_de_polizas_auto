@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace sistema_de_polizas_auto.Models;
 
 public class Cliente
@@ -9,6 +11,6 @@ public class Cliente
     public string Identificacion { get; set; } = string.Empty;
 
     public string Correo { get; set; } = string.Empty;
-
+    [JsonIgnore]
     public ICollection<Poliza> Polizas { get; set; } = new List<Poliza>();
 }

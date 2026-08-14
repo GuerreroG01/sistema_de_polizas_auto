@@ -1,3 +1,5 @@
+using System.Text.Json.Serialization;
+
 namespace sistema_de_polizas_auto.Models;
 
 public class Vehiculo
@@ -13,6 +15,6 @@ public class Vehiculo
     public int Anio { get; set; }
 
     public decimal ValorComercial { get; set; }
-
+    [JsonIgnore]
     public ICollection<Poliza> Polizas { get; set; } = new List<Poliza>();
 }
