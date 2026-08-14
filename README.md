@@ -26,33 +26,44 @@ Para ejecutar el proyecto se necesita tener instalado:
 ## Instrucciones
 
 ### 1. Clonar el repositorio
+
 ```bash
 git clone git@github.com:GuerreroG01/sistema_de_polizas_auto.git
 cd sistema_de_polizas_auto
+```
 
 ### 2. Configurar las variables de entorno
 
-- Copy-Item .env.template .env
+Crear el archivo `.env` a partir de `.env.template`:
 
-### 3. Restaurar Dependencias
+```powershell
+Copy-Item .env.template .env
+```
 
-- dotnet restore
+### 3. Restaurar las dependencias
+
+```bash
+dotnet restore
+```
 
 ### 4. Aplicar las migraciones a la base de datos
 
-- dotnet ef database update
+```bash
+dotnet ef database update
+```
 
-### 5. Ejecutar la api
+### 5. Ejecutar la API
 
-- dotnet run
+```bash
+dotnet run
+```
 
 ## Arquitectura
 
-El proyecto utiliza una separación de responsabilidades basada en:
-
 - **Controllers:** Exposición de los endpoints HTTP.
-- **Services:** Contiene la lógica de negocio y validaciones.
+- **Services:** Contienen la lógica de negocio y validaciones.
 - **Repositories:** Acceso a datos mediante Entity Framework Core.
 - **Models:** Entidades del dominio.
 - **DTOs:** Objetos utilizados para las solicitudes y respuestas de la API.
 - **Data:** Configuración de Entity Framework Core, configuraciones de entidades y datos iniciales.
+- **Migrations:** Migraciones de Entity Framework Core para la creación y actualización de la base de datos.
