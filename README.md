@@ -1,1 +1,58 @@
-# sistema_de_polizas_auto
+# Sistema de Emisión de Seguros de Auto
+
+API REST desarrollada como parte de la prueba técnica para Seguros LAFISE S.A.
+
+El sistema permite gestionar clientes, vehículos, coberturas y pólizas de seguros de auto, incluyendo la emisión de pólizas mediante el cálculo automático de la prima total según las coberturas seleccionadas.
+
+## Tecnologías
+
+- C#
+  .NET 10
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- Code First
+- Entity Framework Core Migrations
+
+## Requisitos previos
+
+Para ejecutar el proyecto se necesita tener instalado:
+
+- .NET 10
+- SQL Server
+- Git
+- Entity Framework Core CLI
+
+## Instrucciones
+
+### 1. Clonar el repositorio
+```bash
+git clone git@github.com:GuerreroG01/sistema_de_polizas_auto.git
+cd sistema_de_polizas_auto
+
+### 2. Configurar las variables de entorno
+
+- Copy-Item .env.template .env
+
+### 3. Restaurar Dependencias
+
+- dotnet restore
+
+### 4. Aplicar las migraciones a la base de datos
+
+- dotnet ef database update
+
+### 5. Ejecutar la api
+
+- dotnet run
+
+## Arquitectura
+
+El proyecto utiliza una separación de responsabilidades basada en:
+
+- **Controllers:** Exposición de los endpoints HTTP.
+- **Services:** Contiene la lógica de negocio y validaciones.
+- **Repositories:** Acceso a datos mediante Entity Framework Core.
+- **Models:** Entidades del dominio.
+- **DTOs:** Objetos utilizados para las solicitudes y respuestas de la API.
+- **Data:** Configuración de Entity Framework Core, configuraciones de entidades y datos iniciales.
